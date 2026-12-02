@@ -1,5 +1,18 @@
 # Changelog
 
+## 2.0
+
+Major update: restructured README with professional presentation and new content.
+
+- Add shields/badges (License, PRs Welcome, Translations)
+- Add full Table of Contents for easy navigation
+- Add **PMKID Attack** section with step-by-step hcxdumptool/hashcat 22000 workflow
+- Add **Defending Your Network** section with defense effectiveness table
+- Strengthen legal disclaimer with explicit legal language
+- Add **Contributing** section and CONTRIBUTING.md
+- Add SECURITY.md with responsible disclosure guidelines
+- Update repo description for better discoverability
+
 ## 1.5
 
 - Add "Note on Modern Tools" section to README covering hashcat mode 22000, hcxdumptool, PMKID attacks, WPA3, and updated interface naming.
